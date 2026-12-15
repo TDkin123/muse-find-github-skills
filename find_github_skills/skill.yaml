@@ -1,0 +1,5 @@
+name: "find_github_skills"
+title: "按需求在 GitHub 找技能"
+description: "When the user asks for a capability or a skill for a task, search installed skills first, then GitHub and skills.sh for a matching skill, vet it, and install only after the user confirms that specific repo."
+category: "Work and knowledge"
+include_in_prompt: true
